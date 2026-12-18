@@ -1,0 +1,9 @@
+# Local data & artifacts
+processed_data/
+checkpoints/*.pt
+checkpoints/*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.zip

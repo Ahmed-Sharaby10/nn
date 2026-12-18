@@ -1,0 +1,34 @@
+arabic handwritten ocr model fine tuning
+*Deep Learning Course Project – Arabic Handwritten OCR Competition*
+
+* Each team must consist of *9–11 students*.
+* The project focuses on *Arabic Handwritten Text Recognition (HTR)*.
+* *PyTorch is mandatory*. Teams are required to fine-tune a pretrained model.
+* Actual model fine-tuning is required, not just inference.
+* Data preprocessing and augmentation are required.
+
+*Suggested Hugging Face Models:*
+1. [ArTrOCR-HTR](https://huggingface.co/BushraAlmod03/ArTrOCR-HTR) – TrOCR.
+2. [Mubsir Arabic HTR](https://huggingface.co/Hatim2221/Mubsir-vl-arabic-htr-adapter) – Qwen2-VL with QLoRA.
+
+Hugging Face Transformers, Trainer, and PEFT are allowed.
+
+*Suggested Datasets:*
+* [KHATT](https://huggingface.co/datasets/TheSeniorTeam/Arabic_Manuscript_Collection_Dataset)
+* [SAQR](https://huggingface.co/datasets/mahmoudsalah01/SAQR)
+* [Egyptian Handwriting](https://huggingface.co/datasets/OmarMDiab/Egyptian-Handwriting-Dataset)
+
+*Deliverables:*
+* Complete Source Code.
+* Technical Report.
+* Project Presentation.
+* Each member's contribution.
+
+*Evaluation:*
+* Character Error Rate (CER).
+* Word Error Rate (WER).
+* Technical implementation and understanding.
+
+*Note:* All teams will be evaluated using a common hidden test dataset.
+
+*Deadline:* During the practical exam week announced by the faculty.
